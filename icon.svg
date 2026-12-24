@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="OpenSpec specification document">
+  <title>OpenSpec specification document</title>
+  <path d="M10.5 5.5h9.8L26.5 11.7v16.8a2 2 0 0 1-2 2h-14a2 2 0 0 1-2-2V7.5a2 2 0 0 1 2-2Z" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M20.3 5.5v6.2h6.2" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M12.6 15.2h8.8M12.6 19.4h8.8" fill="none" stroke="#818cf8" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M13.6 25.2l2.3 2.3 4.6-5.1" fill="none" stroke="#16a34a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

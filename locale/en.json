@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenSpec",
+    "description": "Adds OpenSpec spec-driven development to every session: the bundled OpenSpec CLI is exposed as the `openspec` tool, and the core workflow skills (openspec-propose, openspec-explore, openspec-apply-change, openspec-archive-change and others) appear as model skills and `/openspec-*` commands. No global OpenSpec install is needed; commands run in the session working directory. Disabling the plugin removes the tool and skills from later steps."
+  }
+}

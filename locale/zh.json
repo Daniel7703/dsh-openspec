@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenSpec",
+    "description": "为每个会话启用 OpenSpec 规范驱动开发：内置的 OpenSpec CLI 以 `openspec` 工具提供，核心工作流技能（openspec-propose、openspec-explore、openspec-apply-change、openspec-archive-change 等）作为模型技能和 `/openspec-*` 命令出现。无需全局安装 OpenSpec；命令在会话工作目录中运行。停用插件后，后续步骤将不再提供该工具与技能。"
+  }
+}
