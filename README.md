@@ -1,6 +1,6 @@
 # OpenSpec for DeepSeek Harness
 
-Bundle plugin `@local/dsh-openspec` that brings [OpenSpec](https://github.com/Fission-AI/OpenSpec) spec-driven development into every DeepSeek Harness session.
+Bundle plugin `@daniel7703/dsh-openspec` (published on npm) that brings [OpenSpec](https://github.com/Fission-AI/OpenSpec) spec-driven development into every DeepSeek Harness session.
 
 ## What it adds
 
@@ -43,7 +43,7 @@ Override the row in your profile patch, for example to enable the expanded workf
 
 ```yaml
 - id: openspec
-  name: '@local/dsh-openspec'
+  name: '@daniel7703/dsh-openspec'
   config:
     workflows: [propose, explore, new, continue, apply, update, ff, sync, archive, bulk-archive, verify, onboard]
     timeoutMs: 180000

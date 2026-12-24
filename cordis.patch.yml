@@ -1,4 +1,4 @@
 - insert:
     - id: openspec
-      name: '@local/dsh-openspec'
+      name: '@daniel7703/dsh-openspec'
       config: {}

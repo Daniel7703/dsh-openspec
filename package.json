@@ -1,8 +1,7 @@
 {
-  "name": "@local/dsh-openspec",
+  "name": "@daniel7703/dsh-openspec",
   "version": "0.1.0",
-  "private": true,
-  "description": "OpenSpec spec-driven development for DeepSeek Harness: bundled workflow skills and the openspec CLI tool",
+  "description": "OpenSpec spec-driven development plugin for DeepSeek Harness: bundled workflow skills and the openspec CLI tool",
   "license": "MIT",
   "type": "module",
   "exports": {
@@ -17,7 +16,8 @@
     "assets",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "scripts"
   ],
   "engines": {
     "node": ">=22.20.0",
@@ -33,5 +33,24 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "keywords": [
+    "openspec",
+    "deepseek-harness",
+    "dsh",
+    "spec-driven-development",
+    "ai-agents",
+    "plugin"
+  ],
+  "homepage": "https://github.com/Daniel7703/dsh-openspec#readme",
+  "bugs": {
+    "url": "https://github.com/Daniel7703/dsh-openspec/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daniel7703/dsh-openspec.git"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
